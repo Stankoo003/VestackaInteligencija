@@ -11,19 +11,14 @@
 #   2 - ako podniz ima neparan broj elemenata
 # ============================================================
 
+from itertools import groupby
+
 def stanja_prekidaca(A):
-    B = []
-    i = 0
-    while i < len(A):
-        if not A[i]:
-            i += 1
-        else:
-            broj = 0
-            while i < len(A) and A[i]:
-                broj += 1
-                i += 1
-            B.append(1 if broj % 2 == 0 else 2)
-    return B
+    return [1 if len(list(g)) % 2 == 0 else 2
+            for k, g in groupby(A) if k]
+            
+# groupby(A) grupiše uzastopne iste elemente u listi A.
+# K je taj element a g je zapravo 
 
 
 # ============================================================
