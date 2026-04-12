@@ -73,25 +73,61 @@ if __name__ == "__main__":
         {
             'rb': 1, 'ime': 'Marko', 'prezime': 'Markovic', 'odeljenje': '1A',
             'odgovori': [
-                {'rb': 1, 'id': 'P1', 'bodovi': 1},
-                {'rb': 2, 'id': 'P2', 'bodovi': 0},
-                {'rb': 3, 'id': 'P3', 'bodovi': 1},
+                {'rb': 1,  'id': 'P1',  'bodovi': 1},
+                {'rb': 2,  'id': 'P2',  'bodovi': 0},
+                {'rb': 3,  'id': 'P3',  'bodovi': 1},
+                {'rb': 4,  'id': 'P4',  'bodovi': 1},
+                {'rb': 5,  'id': 'P5',  'bodovi': 0},
+                {'rb': 6,  'id': 'P6',  'bodovi': 1},
+                {'rb': 7,  'id': 'P7',  'bodovi': 0},
+                {'rb': 8,  'id': 'P8',  'bodovi': 1},
+                {'rb': 9,  'id': 'P9',  'bodovi': 1},
+                {'rb': 10, 'id': 'P10', 'bodovi': 0},
             ]
         },
         {
             'rb': 2, 'ime': 'Ana', 'prezime': 'Anic', 'odeljenje': '1A',
             'odgovori': [
-                {'rb': 1, 'id': 'P2', 'bodovi': 1},
-                {'rb': 2, 'id': 'P1', 'bodovi': 0},
-                {'rb': 3, 'id': 'P3', 'bodovi': 1},
+                {'rb': 1,  'id': 'P5',  'bodovi': 1},
+                {'rb': 2,  'id': 'P3',  'bodovi': 1},
+                {'rb': 3,  'id': 'P7',  'bodovi': 1},
+                {'rb': 4,  'id': 'P1',  'bodovi': 0},
+                {'rb': 5,  'id': 'P9',  'bodovi': 1},
+                {'rb': 6,  'id': 'P2',  'bodovi': 1},
+                {'rb': 7,  'id': 'P10', 'bodovi': 0},
+                {'rb': 8,  'id': 'P6',  'bodovi': 1},
+                {'rb': 9,  'id': 'P4',  'bodovi': 0},
+                {'rb': 10, 'id': 'P8',  'bodovi': 1},
             ]
         },
         {
             'rb': 3, 'ime': 'Jovana', 'prezime': 'Jovanovic', 'odeljenje': '1B',
             'odgovori': [
-                {'rb': 1, 'id': 'P3', 'bodovi': 0},
-                {'rb': 2, 'id': 'P1', 'bodovi': 1},
-                {'rb': 3, 'id': 'P2', 'bodovi': 1},
+                {'rb': 1,  'id': 'P8',  'bodovi': 0},
+                {'rb': 2,  'id': 'P4',  'bodovi': 1},
+                {'rb': 3,  'id': 'P10', 'bodovi': 1},
+                {'rb': 4,  'id': 'P2',  'bodovi': 1},
+                {'rb': 5,  'id': 'P6',  'bodovi': 0},
+                {'rb': 6,  'id': 'P1',  'bodovi': 1},
+                {'rb': 7,  'id': 'P3',  'bodovi': 0},
+                {'rb': 8,  'id': 'P9',  'bodovi': 1},
+                {'rb': 9,  'id': 'P5',  'bodovi': 1},
+                {'rb': 10, 'id': 'P7',  'bodovi': 0},
+            ]
+        },
+        {
+            'rb': 4, 'ime': 'Nikola', 'prezime': 'Nikolic', 'odeljenje': '1B',
+            'odgovori': [
+                {'rb': 1,  'id': 'P6',  'bodovi': 1},
+                {'rb': 2,  'id': 'P9',  'bodovi': 0},
+                {'rb': 3,  'id': 'P2',  'bodovi': 1},
+                {'rb': 4,  'id': 'P7',  'bodovi': 1},
+                {'rb': 5,  'id': 'P1',  'bodovi': 1},
+                {'rb': 6,  'id': 'P10', 'bodovi': 1},
+                {'rb': 7,  'id': 'P4',  'bodovi': 1},
+                {'rb': 8,  'id': 'P5',  'bodovi': 0},
+                {'rb': 9,  'id': 'P3',  'bodovi': 1},
+                {'rb': 10, 'id': 'P8',  'bodovi': 0},
             ]
         },
     ]
