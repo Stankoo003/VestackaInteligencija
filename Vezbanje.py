@@ -17,6 +17,20 @@ def statistika(ucenici):
     return [stats(pid) for pid in ids]
 
 
+from functools import reduce
+
+def putevi(mapa, pozaicija):
+    redovi = len(mapa)
+    kolone = len(mapa[0]) # mapa je prvi red.
+    smerovi = [(-1, 0), (1, 0), (0, -1), (0, 1)]
+
+    def dfs(red,kol,posecena):
+        if mapa[red][kol] == 2:
+            return 1 # nadjen je izlaz iz grada.
+        susedi = 
+        
+
+
 if __name__ == "__main__":
 
     print("="*40)
